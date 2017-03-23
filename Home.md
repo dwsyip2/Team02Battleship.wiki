@@ -13,7 +13,7 @@ Visual style: Cuztomised theme and control
 Audio style: Simple music using online resources
 # 3. Game screens and flow.
 ***
-
+main-start
 # 4. User Interface
 ***
 
