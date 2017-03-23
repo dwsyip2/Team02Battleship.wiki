@@ -29,7 +29,7 @@ Welcome to the Team02BattleshipWiki wiki!
 
 # 3. Game screens and flow.
 ***
-![](wiki/gameflow.PNG)
+![](wiki/flow.PNG)
 
 main-start
 # 4. User Interface
