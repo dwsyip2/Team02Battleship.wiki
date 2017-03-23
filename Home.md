@@ -18,7 +18,11 @@ _SwinBattleship_
 </tr>
 <tr>
 <td> Visual style: </td>
-<td> Cuztomised theme and control <br> Audio style: Simple music using online resources </td>
+<td> Cuztomised theme and control </td>
+</tr>
+<tr>
+<td> Audio style: </td>
+<td> Simple music using online resources </td>
 </tr>
 </table>
 # 3. Game screens and flow.
