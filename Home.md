@@ -28,8 +28,9 @@ Welcome to the Team02BattleshipWiki wiki!
 ***
 
 # 3. Game Screens and Flow
-***
 ![](wiki/Flow1.JPG)
+***
+
 
 # 4. User Interface
 Battleship game consists of three main icons such as Start, About and Help. About icon will explain about the history for about the battleship game and the details about the developing the battleship game. Besides that, Help icon will be a platform where the player can get the information about how to play the game. Start icon will lead to the game. After pressing the Game Start icon, player is required to select the level and the level consists of Classic, Salvo and Superweapons. Once the level is selected, player will proceed to the game. When the game is over, score from player, restart icon and quit icon will be displayed.
