@@ -8,8 +8,18 @@ _SwinBattleship_
 # 2. Overview of the gameplay.
 ***
 <table>
- <tr><td>
-Story description: </td><td>SwinBattleship is a guessing game to locate the position of hidden battleships. The game finishes when all battleships are succesfully located under number of try constraint. </td><tr>Target platform: Windows form application <br> Visual style: Cuztomised theme and control <br> Audio style: Simple music using online resources <br>
+ <tr>
+<td> Story description: </td>
+<td> SwinBattleship is a guessing game to locate the position of hidden battleships. The game finishes when all battleships are succesfully located under number of try constraint. </td>
+</tr>
+<tr>
+<td> Target platform: </td>
+<td> Windows form application </td>
+</tr>
+<tr>
+<td> Visual style: </td>
+<td> Cuztomised theme and control <br> Audio style: Simple music using online resources </td>
+</tr>
 </table>
 # 3. Game screens and flow.
 ***
