@@ -24,6 +24,7 @@ Welcome to the Team02BattleshipWiki wiki!
 <td> Simple music using online resources </td>
 </tr>
 </table>
+
 ***
 
 # 3. Game screens and flow.
