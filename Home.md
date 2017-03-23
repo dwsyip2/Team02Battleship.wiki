@@ -5,7 +5,7 @@ Welcome to the Team02BattleshipWiki wiki!
 ![](wiki/gamename.gif)
 ***
 
-# 2. Overview of the gameplay.
+# 2. Overview of the Gameplay
 <table  bgcolor = "#b9dcf7">
 <tr>
 <td><b> Story description: </b></td>
@@ -27,11 +27,10 @@ Welcome to the Team02BattleshipWiki wiki!
 
 ***
 
-# 3. Game screens and flow.
+# 3. Game Screens and Flow
 ***
 ![](wiki/Flow.PNG)
 
-main-start
 # 4. User Interface
 ***
 
