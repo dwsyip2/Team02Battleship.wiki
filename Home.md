@@ -25,6 +25,7 @@ _SwinBattleship_
 <td> Simple music using online resources </td>
 </tr>
 </table>
+
 # 3. Game screens and flow.
 ***
 main-start
