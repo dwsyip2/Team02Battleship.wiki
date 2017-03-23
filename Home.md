@@ -37,7 +37,7 @@ main-start
 # 5. Gameplay
 ***
 
-The game Battleship also know as 'Sea Battle' is a guessing game for two players. It is played on ruled grids board which the players fleets of ships are marked. Before starting the game the player have to arrange the ships on the grid (Horizontal and vertical).The location of the ship is hidden from the other player and the ships has different sizes. Each player take turns to move their own ships, and 1 point will be awarded when each hit on the opponent ship. The main objective of the game is to destroy the opponent's ships. When all the squares of the ship have been hit, the ship is sunk. 
+The game Battleship also known as 'Sea Battle' is a guessing game for two players. It is played on ruled grids board which the players fleets of ships are marked. Before starting the game the player have to arrange the ships on the grid (Horizontal and vertical).The location of the ship is hidden from the other player and the ships has different sizes. Each player take turns to move their own ships, and 1 point will be awarded when each hit on the opponent ship. The main objective of the game is to destroy the opponent's ships. When all the squares of the ship have been hit, the ship is sunk. 
 
 # 6. Assets
 ***
