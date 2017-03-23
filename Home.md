@@ -8,19 +8,19 @@ Welcome to the Team02BattleshipWiki wiki!
 # 2. Overview of the gameplay.
 <table  bgcolor = "#b9dcf7">
 <tr>
-<td> Story description: </td>
+<td><b> Story description: </b></td>
 <td> SwinBattleship is a guessing game to locate the position of hidden battleships. The game finishes when all battleships are succesfully located under number of try constraint. </td>
 </tr>
 <tr>
-<td> Target platform: </td>
+<td><b> Target platform: </b></td>
 <td> Windows form application </td>
 </tr>
 <tr>
-<td> Visual style: </td>
+<td><b> Visual style: </b></td>
 <td> Cuztomised theme and control </td>
 </tr>
 <tr>
-<td> Audio style: </td>
+<td><b> Audio style: </b></td>
 <td> Simple music using online resources </td>
 </tr>
 </table>
