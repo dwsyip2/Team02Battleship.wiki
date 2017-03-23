@@ -1,8 +1,8 @@
 ![](wiki/headingimage.gif)
 Welcome to the Team02BattleshipWiki wiki!
 # 1. Team and Title Details
+![](wiki/teamnumber.gif)
 ***
-> Team02
 
 _SwinBattleship_
 # 2. Overview of the gameplay.
@@ -28,6 +28,7 @@ _SwinBattleship_
 
 # 3. Game screens and flow.
 ***
+![](wiki/gameflow.PNG)
 
 main-start
 # 4. User Interface
