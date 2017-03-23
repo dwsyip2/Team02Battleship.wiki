@@ -1,4 +1,4 @@
-![](wiki/MarketingWallpaper.jpg)
+![](wiki/Jellyfish.jpg)
 Welcome to the Team02BattleshipWiki wiki!
 # 1. Team and Title Details
 ***
