@@ -7,8 +7,8 @@ Welcome to the Team02BattleshipWiki wiki!
 _SwinBattleship_
 # 2. Overview of the gameplay.
 ***
-<table>
- <tr bgcolor = "#b9dcf7">
+<table  bgcolor = "#b9dcf7">
+<tr>
 <td> Story description: </td>
 <td> SwinBattleship is a guessing game to locate the position of hidden battleships. The game finishes when all battleships are succesfully located under number of try constraint. </td>
 </tr>
