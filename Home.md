@@ -28,6 +28,7 @@ _SwinBattleship_
 
 # 3. Game screens and flow.
 ***
+![](wiki/gameflow.PNG)
 
 main-start
 # 4. User Interface
