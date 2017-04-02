@@ -44,3 +44,14 @@ The game Battleship also known as 'Sea Battle' is a guessing game for two player
 # 6. Assets
 The game should include the sound and music on the starting screen or during the gameplay. The player has the option to mute the music and sound when playing the game.
 ***
+
+# 7. Project Planning
+* The team had conducted a meeting and gone through the meeting agenda and meeting minutes.
+* All the team members has agreed on to have a meeting on every Tuesday to discuss on the Battleship game.
+* The task had been distributed among the team members.
+* The team had gone through the battleship code, building and debugging it. The code has errors or bugs which makes the game does not work exactly as it should.
+* The team had created Trello board in which to keep track of the task that needs to be done in the project.
+* Toggl account had been created by forming a group to keep track of the time. 
+* A team member had analysed the project/Battleship code to identify and record the errors that need to be fix.
+* Team leader had converted the Battleship VB Code to C# and fix some errors to debug on testing the game. The code is then committed to GitHub.
+* The final work/documents will be updated on Slack and GitHub.
