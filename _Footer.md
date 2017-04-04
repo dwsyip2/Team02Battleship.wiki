@@ -1,1 +1,1 @@
-<sup>Team02Battleship</sup>
+<b>Team02Battleship</b><sup>HD</sup>
