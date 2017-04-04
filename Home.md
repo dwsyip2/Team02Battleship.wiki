@@ -13,7 +13,7 @@ Welcome to the Team02BattleshipWiki wiki!
 </tr>
 <tr>
 <td><b> Target platform: </b></td>
-<td> Windows form application </td>
+<td> SwinGame </td>
 </tr>
 <tr>
 <td><b> Visual style: </b></td>
