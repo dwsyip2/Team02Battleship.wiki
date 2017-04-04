@@ -42,7 +42,7 @@ The game Battleship also known as 'Sea Battle' is a guessing game for two player
 
 
 # 6. Assets
-The game should include the sound and music on the starting screen or during the gameplay. The player has the option to mute the music and sound when playing the game.
+The Battleship game consists of <i>2D sprites</i>, key framing, sound effects and music.
 ***
 
 # 7. Project Planning
