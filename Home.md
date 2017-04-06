@@ -33,7 +33,7 @@ Welcome to the Team02BattleshipWiki wiki!
 
 
 # 4. User Interface
-Battleship game consists of three main icons such as Start, About and Help. About icon will explain about the history for about the battleship game and the details about the developing the battleship game. Besides that, Help icon will be a platform where the player can get the information about how to play the game. Start icon will lead to the game. After pressing the Game Start icon, player is required to select the level and the level consists of Classic, Salvo and Superweapons. Once the level is selected, player will proceed to the game. When the game is over, score from player, restart icon and quit icon will be displayed.
+Battleship game consists of several main button such as Play, Setup, Scores and Quit. The user can start the game by clicking on the play button and have an option to surrender or quit the current game. For setup, the user can select between the difficulty of the game which are Easy, Medium and Hard. Once it is selected, user will proceed to the game. To view the player rankings, the user can click on the scores button. The user also can quit the game from the menu screen.
 ***
 
 # 5. Gameplay
