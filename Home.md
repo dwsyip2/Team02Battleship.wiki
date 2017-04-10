@@ -55,3 +55,4 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 * A team member had analysed the project/Battleship code to identify and record the errors that need to be fix.
 * Team leader had converted the Battleship VB Code to C# and fix some errors to debug on testing the game. The code is then committed to GitHub.
 * The final work/documents will be updated on Slack and GitHub.
+***
