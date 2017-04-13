@@ -57,10 +57,10 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 * The final work/documents will be updated on Slack and GitHub.
 ***
 
-# 8.Project Execution/Implementation
+# 8. Project Execution/Implementation
 * The team had conducted a meeting and gone through meeting agenda and meeting minutes.
 * The team members had agreed to add additional features into the Battleship game.
-* Task had been distributed among team members.
+* Tasks had been distributed among team members.
 * Deadline for the tasks had been recorded and set on Trello board.
 * The final work will be updated and committed to GitHub.
 ***
