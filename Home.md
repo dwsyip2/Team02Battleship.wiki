@@ -74,7 +74,7 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 </tr>
 <tr>
 <td><b> Setting: </b></td>
-<td> <p>Player can turn on or off the game sound</p> <p> Player can turn on or off the game music</p> </td>
+<td> <p>Player can turn on or off the sound</p> <p> Player can turn on or off the music</p> </td>
 </tr>
 <tr>
 <td><b> How To Play: </b></td>
