@@ -70,7 +70,7 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 <table  bgcolor = "#b9dcf7">
 <tr>
 <td><b> Features  </b></td>
-<td><b> Specification</b> </td>
+<td><b> Specification </b></td>
 </tr>
 <tr>
 <td><b> Setting: </b></td>
@@ -84,4 +84,7 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 <td><b> Music: </b></td>
 <td> Player can change the BGM (Background Music) in the game menu </td>
 </tr>
+<tr>
+<td><b> UI Platform Improvement: </b></td>
+<td> Added the game interfaces by displaying the ships name and also preview the enemy's ships deployment state
 </table>
