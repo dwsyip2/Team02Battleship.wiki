@@ -64,3 +64,23 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 * Deadline for the tasks had been recorded and set on Trello board.
 * The final work will be updated and committed to GitHub.
 ***
+
+# 9. Additional Features
+# 2. Overview of the Gameplay
+<table  bgcolor = "#b9dcf7">
+<tr>
+<td><b> Features  </b></td>
+</tr>
+<tr>
+<td><b> Setting: </b></td>
+<td> <p>Player can turn on or off the game sound</p> <p> Player can turn on or off the game music</p> </td>
+</tr>
+<tr>
+<td><b> Visual style: </b></td>
+<td> Cuztomised theme and control </td>
+</tr>
+<tr>
+<td><b> Audio style: </b></td>
+<td> Simple music using online resources </td>
+</tr>
+</table>
