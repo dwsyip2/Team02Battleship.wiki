@@ -33,7 +33,7 @@ Welcome to the Team02BattleshipWiki wiki!
 
 
 # 4. User Interface
-Battleship game consists of several main button such as Play, Setup, Scores and Quit. The user can start the game by clicking on the play button and have an option to surrender or quit from current game. For setup, the user can select between the difficulty of the game which are Easy, Medium and Hard. Once it is selected, user will proceed to the game. To view the player rankings, the user can click on the scores button. The user also can quit the game from the menu screen.
+Battleship game consists of several main button such as Play, Setup, Settings, Scores, HowToPlay, Music and Quit. The player can start the game by clicking on the play button and have an option to surrender or quit from current game. For setup, the player can select between the difficulty of the game which are Easy, Medium and Hard. Once it is selected, player will proceed to the game. The player can read the instructions before starting the game by clicking the HowToPlay button. The player also can change the BGM(Background music) and also turn off the music and sound in the game menu. Besides, To view the player rankings, the player can click on the scores button. The player also can quit the game from the menu screen.
 ***
 
 # 5. Gameplay
