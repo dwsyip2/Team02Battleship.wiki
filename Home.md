@@ -68,10 +68,10 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 # 9. Additional Features
 
 <table  bgcolor = "#b9dcf7">
-<th>
-<b>Features  </b>
-<td><b>Specification</b> </td>
-</th>
+<tr>
+<td><b> Features  </b></td>
+<td><b> Specification</b> </td>
+</tr>
 <tr>
 <td><b> Setting: </b></td>
 <td> <p>Player can turn on or off the game sound</p> <p> Player can turn on or off the game music</p> </td>
