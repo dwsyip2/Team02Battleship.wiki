@@ -86,5 +86,5 @@ The Battleship game consists of <i>2D sprites</i>, <i>key framing</i>, <i>sound 
 </tr>
 <tr>
 <td><b> UI Platform Improvement: </b></td>
-<td> Added the game interfaces by displaying the ships name and also preview the enemy's ships deployment state
+<td> 1.Added the game interfaces by displaying the ships name and also preview the enemy's ships deployment state
 </table>
